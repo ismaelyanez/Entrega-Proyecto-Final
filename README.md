@@ -12,3 +12,8 @@ Para lograr el ajuste del pulso, se hizo un plegado (folding): se ponen todos lo
 
 ## Datos
 El archivo csv de datos no esta incluido debido que excede el tamaño maximo para GitHub (+25Mb).
+
+## Cómo ejecutarlo
+1. Abrir `pulsar_folding.ipynb` en Google Colab.
+2. Subir `datos_C_curvaluz_pulsar.csv` desde el ícono de la carpeta, a la izquierda.
+3. Ir a Entorno de ejecución y elegir Ejecutar todo.
